@@ -2,8 +2,8 @@
 
 namespace Tests\Feature\Admin;
 
-use App\Models\User;
 use App\Models\Department;
+use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Foundation\Testing\WithFaker;
 use Tests\TestCase;
@@ -54,7 +54,7 @@ class EmployeeTest extends TestCase
             'department_id' => $department->id,
             'role' => 'employee',
         ];
-        
+
         $response = $this->post(route('admin.employees.store'), $data);
 
         $response->assertRedirect(route('admin.employees.index'));
@@ -160,7 +160,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -183,7 +183,7 @@ class EmployeeTest extends TestCase
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
         $otherEmployee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -204,7 +204,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -225,7 +225,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'email' => $this->faker->unique()->safeEmail(),
@@ -245,7 +245,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -265,7 +265,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -299,7 +299,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),
@@ -321,7 +321,7 @@ class EmployeeTest extends TestCase
         // Arrange
         $department = Department::create(['name' => 'Test Department']);
         $employee = User::factory()->create(['department_id' => $department->id]);
-        
+
         // Data update
         $data = [
             'name' => $this->faker->name(),

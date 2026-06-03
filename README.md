@@ -21,8 +21,8 @@
 |---|---|---|
 | Setup Docker (PHP 8.4, Nginx, MySQL) | Selesai | Laravel 13 berjalan di atas Docker |
 | Autentikasi (Laravel Breeze) | Selesai | Login, register, reset password |
-| Multi-role (Spatie Permission) | Dalam proses | Setup roles & permissions |
-| CRUD Karyawan & Departemen | Belum | - |
+| Multi-role (Spatie Permission) | Selesai | Setup roles & permissions |
+| CRUD Karyawan & Departemen | Dalam Proses | - |
 | Fitur QR Code Check-in/out | Belum | - |
 | Validasi Lokasi GPS | Belum | - |
 | Dashboard & Grafik | Belum | - |

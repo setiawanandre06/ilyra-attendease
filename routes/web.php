@@ -2,7 +2,7 @@
 
 use App\Http\Controllers\Admin\DepartmentController;
 use App\Http\Controllers\Admin\EmployeeController;
-use APp\Http\Controllers\Admin\OfficeLocationController;
+use App\Http\Controllers\Admin\OfficeLocationController;
 use App\Http\Controllers\AttendanceController;
 use App\Http\Controllers\LeaveController;
 use App\Http\Controllers\ProfileController;
